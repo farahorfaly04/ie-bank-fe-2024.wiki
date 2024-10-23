@@ -68,7 +68,7 @@ The IE Bank Account Management System allows users to manage their bank accounts
 These components work in sync: when a user action is initiated through the view, the controller updates the model (database), and the view is updated to reflect any changes. This interconnectedness ensures that the application functions seamlessly, with the MVC architecture supporting the flow of data and logic throughout the system.
 
 ### Infrastructure Architecture Design
-![Infrastructure Architecture Design](/infrastructure-architecture-design.png)
+![Infrastructure Architecture Design](infrastructure-architecture-design.png)
 
 ### Environments Design
 
